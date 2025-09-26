@@ -10,7 +10,7 @@ Reconcile your payments in minutes, not hours.
 
 ## 👋 Join Early Access
 We’re opening early access to a limited number of users.  
-Sign up here 👉 [Join Early Access](https://forms.gle/YOUR_FORM_LINK)
+Sign up here 👉 [Join Early Access](https://forms.gle/566tsfZdjVTCcV189)
 
 ---
 
